@@ -1,6 +1,10 @@
-FrostWire will only detect VPN sessions we've been able to test with users like you.
+FrostWire on Windows will only detect VPN sessions we've been able to test with users like you.
 
-If you are using a VPN provider that's not recommended in our [VPN web page](https://www.frostwire.com/vpn) there's a chance FrostWire will not know about it and you can help us fix that today.
+In Windows FrostWire just looks at the names of the Network Interfaces and if it finds a known VPN provider from [this list](https://github.com/frostwire/frostwire/blob/master/desktop/src/com/limegroup/gnutella/gui/VPNs.java#L84) it turns the VPN Indicator to Green, otherwise, even if you have a VPN session on it will not display it correctly.
+
+***NOTE: As long as your VPN session is on, FrostWire will use it unless you've manually told FrostWire to use some other network interface in the advanced network settings of FrostWire***
+
+If you are using a VPN provider that's not recommended in our [VPN web page](https://www.frostwire.com/vpn) there's a chance FrostWire will not know about it and you can help us fix that today by helping us add it to [the list](https://github.com/frostwire/frostwire/blob/master/desktop/src/com/limegroup/gnutella/gui/VPNs.java#L84).
 
 We'll need you to let us know the name of the Network Interface your VPN provider creates when you start a a VPN session.
 
