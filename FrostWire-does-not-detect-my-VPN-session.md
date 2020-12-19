@@ -33,6 +33,6 @@ Interface List
 
 ## macOS & Linux
 
-Let's talk on discord, this shouldn't be happening there as detection is a bit more generic there.
+Let's talk on discord, this shouldn't be happenin, detection in POSIX operating systems is pretty generic.
 
 
