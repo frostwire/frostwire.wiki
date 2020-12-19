@@ -33,6 +33,6 @@ Interface List
 
 ## macOS & Linux
 
-Let's talk on discord, this shouldn't be happenin, detection in POSIX operating systems is pretty generic.
+Let's talk on discord, this shouldn't be happenin, VPN network interface detection in POSIX operating systems is pretty generic.
 
 
