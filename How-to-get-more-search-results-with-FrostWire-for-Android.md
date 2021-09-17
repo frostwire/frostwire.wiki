@@ -2,7 +2,7 @@
 
 FrostWire Basic from Google Play is a BitTorrent client only. It means that it only downloads from the BitTorrent Network and it can only search selected torrent trackers.
 
-Best way to increase the number of search results is to upgrade to FrostWire Plus, which in addition to the BitTorrent Network downloads from YouTube & SoundCloud.
+Best way to increase the number of search results is to upgrade to FrostWire Plus, which in addition to the BitTorrent Network downloads from YouTube & SoundCloud*.
 
 [Get FrostWire Plus](https://www.frostwire.com/android)
 
@@ -31,3 +31,5 @@ try `"Kellee Maize Something Sacred"`
 or just "Kellee Maize"
 
 You might still find the track called 'Something Sacred' from an album entitled 'Aligned Archetype' by Kellee Maize :)
+
+** This feature was dropped but we're working on bringing it back between the end of 2021 and first half of 2022 along with hundreds of other video websites, not just YouTube, the same way it works on desktop.
