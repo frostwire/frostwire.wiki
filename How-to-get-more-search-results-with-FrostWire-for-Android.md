@@ -2,7 +2,7 @@
 
 FrostWire Basic from Google Play is a BitTorrent client only. It means that it only downloads from the BitTorrent Network and it can only search selected torrent trackers.
 
-Best way to increase the number of search results is to upgrade to FrostWire Plus, which in addition to the BitTorrent Network downloads from YouTube & SoundCloud*.
+Best way to increase the number of search results is to upgrade to FrostWire Plus, which in addition to the BitTorrent Network downloads from YouTube & SoundCloud**.
 
 [Get FrostWire Plus](https://www.frostwire.com/android)
 
